@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Guia digital para huespedes de Nexus Guest Guide en Copacabana, Bolivia."
+    />
+    <title>Nexus Guest Guide</title>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <section class="language-gate" id="languageGate" aria-labelledby="languageGateTitle">
+      <div class="language-card">
+        <div class="language-card__brand">
+          <div class="language-logo" aria-hidden="true">
+            <img src="assets/img/logo-hotel.webp" alt="" />
+          </div>
+          <p class="section-label">Nexus Guest Guide</p>
+          <h1 id="languageGateTitle">Selecciona tu idioma</h1>
+          <p>Elige un idioma para continuar con la guia digital.</p>
+        </div>
+        <div class="language-options" aria-label="Opciones de idioma">
+          <button class="language-option" type="button" data-language="es">
+            <span>Español</span>
+            <small>Continuar en español</small>
+          </button>
+          <button class="language-option" type="button" data-language="en">
+            <span>English</span>
+            <small>Continue in English</small>
+          </button>
+          <button class="language-option" type="button" data-language="fr">
+            <span>Français</span>
+            <small>Continuer en français</small>
+          </button>
+          <button class="language-option" type="button" data-language="pt">
+            <span>Português</span>
+            <small>Continuar em português</small>
+          </button>
+        </div>
+        <a class="nexus-home-link" href="../index.html">Volver al inicio principal</a>
+      </div>
+    </section>
+
+    <div class="page-shell is-hidden" id="top">
+      <header class="hero">
+        <div class="hero__media" aria-label="Espacio para foto principal del hotel">
+          
+          <img src="assets/img/banner-hotel.webp" alt="Vista principal del hotel" />
+         
+         
+        </div>
+
+        <div class="hero__content">
+          <div class="logo-placeholder" aria-label="Espacio para logo del hotel">
+           
+            <img src="assets/img/logo-hotel.webp" alt="Logo del hotel" />
+            
+          </div>
+          <p class="eyebrow">Guia digital para huespedes</p>
+          <h1>Nexus Guest Guide</h1>
+          <p class="hero__subtitle">Bienvenido a Copacabana, Bolivia</p>
+          <a class="nexus-home-link nexus-home-link--hero" href="../index.html">Volver al inicio principal</a>
+          <button class="language-change" id="changeLanguage" type="button">
+            <i class="fa-solid fa-language" aria-hidden="true"></i>
+            Cambiar idioma
+          </button>
+        </div>
+      </header>
+
+      <main>
+        <section class="quick-actions" id="mainMenu" aria-label="Botonera principal">
+          <div class="action-group action-group--primary">
+            <div class="action-group__heading">
+              <p class="section-label">Bienvenido</p>
+               
+            </div>
+            <div class="action-grid action-grid--primary">
+              <button class="action-card" type="button" data-scroll-target="reception">
+                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                <span>WhatsApp Recepcion</span>
+              </button>
+              <button class="action-card" type="button" data-scroll-target="wifi">
+                <i class="fa-solid fa-wifi" aria-hidden="true"></i>
+                <span>WiFi</span>
+              </button>
+              <button class="action-card" type="button" data-scroll-target="location">
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                <span>Ubicacion</span>
+              </button>
+              <button class="action-card" type="button" data-scroll-target="emergency">
+                <i class="fa-solid fa-kit-medical" aria-hidden="true"></i>
+                <span>Emergencias</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="action-group">
+            <div class="action-group__heading">
+              <p class="section-label">Dentro del hotel</p>
+              <h2>Informacion de estadia</h2>
+            </div>
+            <div class="action-grid">
+              <button class="action-card" type="button" data-scroll-target="schedule">
+                <i class="fa-regular fa-clock" aria-hidden="true"></i>
+                <span>Horarios</span>
+              </button>
+              <button class="action-card" type="button" data-scroll-target="breakfast">
+                <i class="fa-solid fa-mug-saucer" aria-hidden="true"></i>
+                <span>Desayuno</span>
+              </button>
+              <button class="action-card" type="button" data-scroll-target="services">
+                <i class="fa-solid fa-bell-concierge" aria-hidden="true"></i>
+                <span>Servicios</span>
+              </button>
+              <button class="action-card" type="button" data-scroll-target="laundry">
+                <i class="fa-solid fa-shirt" aria-hidden="true"></i>
+                <span>Lavanderia</span>
+              </button>
+              <button class="action-card" type="button" data-scroll-target="rules">
+                <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+                <span>Reglas del hotel</span>
+              </button>
+              <button class="action-card" type="button" data-scroll-target="checkout">
+                <i class="fa-solid fa-door-open" aria-hidden="true"></i>
+                <span>Check-out</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="action-group">
+            <div class="action-group__heading">
+              <p class="section-label">Extra</p>
+              <h2>Experiencias y ventas</h2>
+            </div>
+            <div class="action-grid">
+              <button class="action-card" type="button" data-scroll-target="tours">
+                <i class="fa-solid fa-route" aria-hidden="true"></i>
+                <span>Tours</span>
+              </button>
+              <button class="action-card" type="button" data-scroll-target="transport">
+                <i class="fa-solid fa-van-shuttle" aria-hidden="true"></i>
+                <span>Transporte</span>
+              </button>
+              <button class="action-card" type="button" data-scroll-target="restaurants">
+                <i class="fa-solid fa-utensils" aria-hidden="true"></i>
+                <span>Restaurantes</span>
+              </button>
+              <button class="action-card" type="button" data-scroll-target="copacabana">
+                <i class="fa-solid fa-mountain-sun" aria-hidden="true"></i>
+                <span>Que hacer en Copacabana</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="action-group">
+            <div class="action-group__heading">
+              <p class="section-label">Soporte</p>
+              <h2>Ayuda adicional</h2>
+            </div>
+            <div class="action-grid">
+              <button class="action-card" type="button" data-scroll-target="luggage">
+                <i class="fa-solid fa-suitcase-rolling" aria-hidden="true"></i>
+                <span>Guardaequipaje</span>
+              </button>
+              <button class="action-card" type="button" data-scroll-target="faq">
+                <i class="fa-regular fa-circle-question" aria-hidden="true"></i>
+                <span>Preguntas frecuentes</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section class="welcome-card">
+          <div>
+            <p class="section-label">Bienvenida</p>
+            <h2>Estamos felices de recibirte</h2>
+          </div>
+          <p>
+            Esta guia reune la informacion esencial para que tu estadia sea comoda:
+            contacto directo con recepcion, datos de WiFi, horarios, servicios,
+            recomendaciones locales y apoyo en caso de emergencia.
+          </p>
+        </section>
+
+        <section class="content-grid" aria-label="Informacion principal del hotel">
+          <article class="info-card" id="reception">
+            <div class="card-heading">
+              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+              <div>
+                <p class="section-label">Contacto</p>
+                <h2>WhatsApp Recepcion</h2>
+              </div>
+            </div>
+            <p class="card-copy">
+              Escribenos para pedir ayuda con tu habitacion, solicitar informacion local,
+              coordinar servicios o avisar si llegaras tarde.
+            </p>
+            <div class="button-row">
+              <a class="primary-button" id="whatsappReception" href="#">
+                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                Abrir WhatsApp
+              </a>
+              <a class="secondary-button" id="callReception" href="#">
+                <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                Llamar
+              </a>
+            </div>
+            <button class="return-menu" type="button" data-scroll-target="mainMenu">
+              <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+              Volver a la botonera
+            </button>
+          </article>
+
+          <article class="info-card" id="wifi">
+            <div class="card-heading">
+              <i class="fa-solid fa-wifi" aria-hidden="true"></i>
+              <div>
+                <p class="section-label">Conexion</p>
+                <h2>WiFi</h2>
+              </div>
+            </div>
+            <p class="card-copy">
+              Selecciona tu hotel y toca la contrasena para copiarla.
+            </p>
+            <div class="wifi-network-list" id="wifiNetworks" aria-label="Contrasenas WiFi disponibles">
+              <button class="wifi-network-item" type="button" data-wifi-password="nexuscopacabana">
+                <span>Coworking</span>
+                <strong>nexuscopacabana</strong>
+                <i class="fa-regular fa-copy" aria-hidden="true"></i>
+              </button>
+              <button class="wifi-network-item" type="button" data-wifi-password="mirasol2025">
+                <span>Backpackers</span>
+                <strong>mirasol2025</strong>
+                <i class="fa-regular fa-copy" aria-hidden="true"></i>
+              </button>
+            </div>
+            <button class="return-menu" type="button" data-scroll-target="mainMenu">
+              <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+              Volver a la botonera
+            </button>
+          </article>
+
+          <article class="info-card" id="location">
+            <div class="card-heading">
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+              <div>
+                <p class="section-label">Llegada</p>
+                <h2>Ubicacion</h2>
+              </div>
+            </div>
+            <p class="card-copy">
+              Tenemos dos hoteles en Copacabana. Revisa bien el nombre de tu reserva
+              antes de abrir la ruta para llegar a la ubicacion correcta.
+            </p>
+            <div class="location-options">
+              <div class="location-option">
+                <div>
+                  <h3>Nexus Backpackers</h3>
+                  <p>Opcion ideal si tu reserva indica Backpackers. Abre la ruta exacta antes de salir.</p>
+                </div>
+                <a class="location-map-button" id="mapsBackpackersLink" href="#" target="_blank" rel="noreferrer">
+                  <i class="fa-solid fa-map-location-dot" aria-hidden="true"></i>
+                  Abrir ubicacion
+                </a>
+              </div>
+              <div class="location-option">
+                <div>
+                  <h3>Nexus Hotel coworking</h3>
+                  <p>Usa esta opcion si tu reserva corresponde al hotel coworking.</p>
+                </div>
+                <a class="location-map-button" id="mapsCoworkingLink" href="#" target="_blank" rel="noreferrer">
+                  <i class="fa-solid fa-map-location-dot" aria-hidden="true"></i>
+                  Abrir ubicacion
+                </a>
+              </div>
+            </div>
+            <button class="return-menu" type="button" data-scroll-target="mainMenu">
+              <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+              Volver a la botonera
+            </button>
+          </article>
+
+          <article class="info-card" id="emergency">
+            <div class="card-heading">
+              <i class="fa-solid fa-kit-medical" aria-hidden="true"></i>
+              <div>
+                <p class="section-label">Urgente</p>
+                <h2>Emergencias</h2>
+              </div>
+            </div>
+            <div class="emergency-grid">
+              <a href="tel:110">
+                <span>Policia</span>
+                <strong>110</strong>
+              </a>
+              <a href="tel:118">
+                <span>Centro medico</span>
+                <strong>+59164923492</strong>
+              </a>
+              <a id="emergencyReception" href="#">
+                <span>Recepcion</span>
+                <strong>Contactar</strong>
+              </a>
+            </div>
+            <button class="return-menu" type="button" data-scroll-target="mainMenu">
+              <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+              Volver a la botonera
+            </button>
+          </article>
+
+          <article class="info-card" id="schedule">
+            <div class="card-heading">
+              <i class="fa-regular fa-clock" aria-hidden="true"></i>
+              <div>
+                <p class="section-label">Estadia</p>
+                <h2>Horarios</h2>
+              </div>
+            </div>
+            <div class="data-list">
+              <div><span>Check-in</span><strong>12:00</strong></div>
+              <div><span>Check-out</span><strong>11:00</strong></div>
+              <div><span>Desayuno</span><strong>08:00 - 10:00</strong></div>
+              <div><span>Recepcion</span><strong>06:00 - 23:59</strong></div>
+            </div>
+            <button class="return-menu" type="button" data-scroll-target="mainMenu">
+              <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+              Volver a la botonera
+            </button>
+          </article>
+
+          <article class="info-card" id="breakfast">
+            <div class="card-heading">
+              <i class="fa-solid fa-mug-saucer" aria-hidden="true"></i>
+              <div>
+                <p class="section-label">Manana</p>
+                <h2>Desayuno</h2>
+              </div>
+            </div>
+            <p class="card-copy">
+              El desayuno se sirve todos los dias de 08:00 a 10:00 a.m. Es de
+              autoservicio y puedes servirte libremente durante el horario establecido.
+            </p>
+            <div class="breakfast-details">
+              <!-- <div class="breakfast-detail">
+                <h3>Lugar del desayuno</h3>
+                <p><strong>Nexus Backpackers:</strong> Primer piso del hostal.</p>
+                <p><strong>Nexus Hotel coworking:</strong> Planta baja del Hotel.</p>
+              </div> -->
+              <div class="breakfast-detail">
+                <h3>Incluye</h3>
+                <ul class="compact-list">
+                  <li>Cafe, te y mate de coca</li>
+                  <li>Jugo y fruta de temporada</li>
+                  <li>Pan fresco, mermelada y mantequilla</li>
+                </ul>
+              </div>
+              <div class="breakfast-detail">
+                <h3>Salida temprana</h3>
+                <p>
+                  Si necesitas desayunar antes del horario habitual, avisanos el dia
+                  anterior para revisar las opciones disponibles.
+                </p>
+              </div>
+              <div class="breakfast-detail">
+                <h3>Menu adicional</h3>
+                <p>
+                  Tambien contamos con opciones de desayuno y bebidas adicionales con
+                  costo extra. Puedes consultar el menu por WhatsApp.
+                </p>
+              </div>
+            </div>
+            <a class="primary-button" id="earlyBreakfastWhatsapp" href="#">
+              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+              Avisar desayuno temprano
+            </a>
+            <button class="return-menu" type="button" data-scroll-target="mainMenu">
+              <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+              Volver a la botonera
+            </button>
+          </article>
+
+          <article class="info-card" id="services">
+            <div class="card-heading">
+              <i class="fa-solid fa-bell-concierge" aria-hidden="true"></i>
+              <div>
+                <p class="section-label">Hotel</p>
+                <h2>Servicios</h2>
+              </div>
+            </div>
+            <ul class="feature-list">
+              <li><i class="fa-solid fa-shower" aria-hidden="true"></i>Ducha caliente</li>
+              <li><i class="fa-solid fa-square-parking" aria-hidden="true"></i>Parqueo</li>
+              <li><i class="fa-solid fa-couch" aria-hidden="true"></i>Areas comunes</li>
+              <li><i class="fa-solid fa-print" aria-hidden="true"></i>Impresora</li>
+              <li><i class="fa-solid fa-shirt" aria-hidden="true"></i>Lavanderia</li>
+              <li><i class="fa-solid fa-suitcase-rolling" aria-hidden="true"></i>Guardaequipaje</li>
+              <li><i class="fa-solid fa-table-cells-large" aria-hidden="true"></i>Mesa de billar</li>
+              <li><i class="fa-solid fa-tv" aria-hidden="true"></i>Television</li>
+              <li><i class="fa-solid fa-laptop" aria-hidden="true"></i>Area de coworking</li>
+            </ul>
+            <button class="return-menu" type="button" data-scroll-target="mainMenu">
+              <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+              Volver a la botonera
+            </button>
+          </article>
+
+          <article class="info-card" id="rules">
+            <div class="card-heading">
+              <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+              <div>
+                <p class="section-label">Convivencia</p>
+                <h2>Reglas del hotel</h2>
+              </div>
+            </div>
+            <ul class="rule-list">
+              <li>Manten bajo el volumen durante las horas de descanso.</li>
+              <li>No fumes dentro de las habitaciones ni areas interiores.</li>
+              <li>Entrega la llave en recepcion al hacer check-out.</li>
+              <li>Informa cualquier dano o inconveniente para ayudarte de inmediato.</li>
+              <li>Cuida tus objetos personales; recepcion puede orientarte sobre guardaequipaje.</li>
+            </ul>
+            <button class="return-menu" type="button" data-scroll-target="mainMenu">
+              <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+              Volver a la botonera
+            </button>
+          </article>
+
+          <article class="info-card" id="checkout">
+            <div class="card-heading">
+              <i class="fa-solid fa-door-open" aria-hidden="true"></i>
+              <div>
+                <p class="section-label">Salida</p>
+                <h2>Check-out</h2>
+              </div>
+            </div>
+            <div class="data-list">
+              <div><span>Hora limite</span><strong>11:00</strong></div>
+              <div><span>Llave</span><strong>Entregar en recepcion</strong></div>
+              <div><span>Salida tardia</span><strong>Sujeta a disponibilidad</strong></div>
+            </div>
+            <button class="return-menu" type="button" data-scroll-target="mainMenu">
+              <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+              Volver a la botonera
+            </button>
+          </article>
+
+          <article class="info-card" id="tours">
+            <div class="card-heading">
+              <i class="fa-solid fa-route" aria-hidden="true"></i>
+              <div>
+                <p class="section-label">Experiencias</p>
+                <h2>Isla del Sol e Isla de la Luna</h2>
+              </div>
+            </div>
+            <p class="card-copy">
+              Visita dos de los destinos mas importantes del Lago Titicaca. Las
+              embarcaciones salen diariamente desde el puerto de Copacabana a las
+              09:00 a.m.
+            </p>
+            <div class="service-details">
+              <div class="service-detail">
+                <h3>Ruta recomendada</h3>
+                <p>
+                  Copacabana -> Isla de la Luna -> Isla del Sol sector norte ->
+                  Islas Flotantes -> Copacabana.
+                </p>
+                <p>
+                  La experiencia mas completa: Templo de las Virgenes, sitios
+                  arqueologicos del norte e Islas Flotantes.
+                </p>
+              </div>
+              <div class="service-detail">
+                <h3>Otras rutas disponibles</h3>
+                <ul class="compact-list">
+                  <li>Isla de la Luna + Isla del Sol sector sur + Islas Flotantes.</li>
+                  <li>Isla del Sol sector norte + Islas Flotantes.</li>
+                  <li>Isla del Sol sector sur, opcion corta y economica.</li>
+                </ul>
+              </div>
+              <div class="service-detail">
+                <h3>Precio y pago</h3>
+                <p><strong>Desde 80 Bs por persona.</strong></p>
+                <p>Tambien puedes pagar con tarjeta. Consulta disponibilidad por WhatsApp.</p>
+              </div>
+            </div>
+            <a class="primary-button" id="tourWhatsapp" href="https://wa.me/59177526512?text=Hola%2C%20soy%20hu%C3%A9sped%20del%20hotel.%20Quisiera%20comprar%20un%20ticket%20para%20el%20tour%20Isla%20del%20Sol%20e%20Isla%20de%20la%20Luna.%20%C2%BFPodr%C3%ADan%20indicarme%20disponibilidad%2C%20ruta%20y%20forma%20de%20pago%3F" target="_blank" rel="noreferrer">
+              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+              Comprar ticket
+            </a>
+            <button class="return-menu" type="button" data-scroll-target="mainMenu">
+              <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+              Volver a la botonera
+            </button>
+          </article>
+
+          <article class="info-card" id="transport">
+            <div class="card-heading">
+              <i class="fa-solid fa-van-shuttle" aria-hidden="true"></i>
+              <div>
+                <p class="section-label">Movilidad</p>
+                <h2>Transporte</h2>
+              </div>
+            </div>
+            <p class="card-copy">
+              Moverse desde y hacia Copacabana es sencillo. Estas son las opciones
+              principales para continuar tu viaje.
+            </p>
+            <div class="service-details">
+              <div class="service-detail">
+                <h3>Buses a La Paz</h3>
+                <p><strong>Bus turistico:</strong> salida 1:00 p.m., aprox. 60 Bs por persona.</p>
+                <p><strong>Bus local:</strong> salidas de 6:00 a.m. a 6:00 p.m., cada 30 min., 40 a 50 Bs.</p>
+              </div>
+              <div class="service-detail">
+                <h3>Buses a Peru</h3>
+                <p>Salidas diarias hacia Puno a la 1:00 p.m. y 6:00 p.m.</p>
+                <p>Recomendamos comprar boletos con anticipacion para asegurar disponibilidad.</p>
+              </div>
+              <div class="service-detail">
+                <h3>Taxis</h3>
+                <p>Disponibles en plazas y calles principales. Dentro del centro: aprox. 15 Bs por vehiculo.</p>
+                <p>Para destinos fuera del centro, confirma el precio antes de iniciar el viaje.</p>
+              </div>
+              <div class="service-detail">
+                <h3>Recomendaciones</h3>
+                <ul class="compact-list">
+                  <li>Compra boletos antes en fines de semana, feriados y temporada alta.</li>
+                  <li>Llega a la parada al menos 15 minutos antes de la salida.</li>
+                  <li>Recepcion puede ayudarte a organizar transporte o reservas.</li>
+                </ul>
+              </div>
+            </div>
+            <a class="primary-button" id="privateTaxiWhatsapp" href="https://wa.me/59177526512?text=Hola%2C%20soy%20hu%C3%A9sped%20del%20hotel.%20Quisiera%20solicitar%20un%20taxi%20privado.%20%C2%BFPodr%C3%ADan%20ayudarme%20con%20disponibilidad%20y%20precio%3F" target="_blank" rel="noreferrer">
+              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+              Pedir taxi privado
+            </a>
+            <button class="return-menu" type="button" data-scroll-target="mainMenu">
+              <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+              Volver a la botonera
+            </button>
+          </article>
+
+          <article class="info-card" id="restaurants">
+            <div class="card-heading">
+              <i class="fa-solid fa-utensils" aria-hidden="true"></i>
+              <div>
+                <p class="section-label">Comida</p>
+                <h2>Restaurantes y gastronomia</h2>
+              </div>
+            </div>
+            <p class="card-copy">
+              Copacabana tiene opciones para distintos gustos y presupuestos. Estas
+              son las dos zonas principales para comer bien durante tu estadia.
+            </p>
+            <div class="service-details">
+              <div class="service-detail">
+                <h3>Avenida 6 de Agosto</h3>
+                <p>
+                  Zona turistica con restaurantes, cafeterias, agencias, souvenirs y
+                  comercios. Buena opcion si buscas variedad, ambiente agradable y
+                  opciones internacionales.
+                </p>
+                <p><strong>Platos desde 35 Bs por persona.</strong></p>
+              </div>
+              <div class="service-detail">
+                <h3>Mercado Principal</h3>
+                <p>
+                  Opcion local para probar comida boliviana casera a mejor precio.
+                  Ideal si quieres una experiencia mas autentica y economica.
+                </p>
+                <p><strong>Platos desde 15 Bs por persona.</strong></p>
+              </div>
+              <div class="service-detail">
+                <h3>Nuestra recomendacion</h3>
+                <ul class="compact-list">
+                  <li>Para variedad y ambiente turistico: Avenida 6 de Agosto.</li>
+                  <li>Para comida casera y ahorrar: alrededores del Mercado Principal.</li>
+                </ul>
+              </div>
+            </div>
+            <button class="return-menu" type="button" data-scroll-target="mainMenu">
+              <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+              Volver a la botonera
+            </button>
+          </article>
+
+          <article class="info-card" id="copacabana">
+            <div class="card-heading">
+              <i class="fa-solid fa-mountain-sun" aria-hidden="true"></i>
+              <div>
+                <p class="section-label">Ciudad</p>
+                <h2>Que hacer en Copacabana</h2>
+              </div>
+            </div>
+            <div class="stacked-items">
+              <div>
+                <h3>Basilica y plaza principal</h3>
+                <p>
+                  Caminata clasica por el centro de Copacabana: Plaza Principal 2 de
+                  Febrero, Basilica de Nuestra Senora de Copacabana, Capilla de las
+                  Velas y Mercado Popular. Ideal para conocer la cultura local,
+                  comprar recuerdos y tomar buenas fotos.
+                </p>
+                <a class="location-map-button inline-map-button" id="mapsPlazaLink" href="#" target="_blank" rel="noreferrer">
+                  <i class="fa-solid fa-map-location-dot" aria-hidden="true"></i>
+                  Ver ubicacion de la plaza
+                </a>
+              </div>
+              <div>
+                <h3>Calvario</h3>
+                <p>
+                  Uno de los miradores mas emblematicos de Copacabana. El ascenso
+                  pasa por las estaciones del Via Crucis y toma entre 30 y 45
+                  minutos. Recomendado al amanecer o atardecer por sus vistas al lago
+                  y la ciudad.
+                </p>
+                <a class="location-map-button inline-map-button" id="mapsCalvarioLink" href="#" target="_blank" rel="noreferrer">
+                  <i class="fa-solid fa-map-location-dot" aria-hidden="true"></i>
+                  Ver ubicacion del Calvario
+                </a>
+              </div>
+              <div>
+                <h3>Playa Blanca de Chani</h3>
+                <p>
+                  Playa tranquila a pocos kilometros de Copacabana, perfecta para
+                  descansar junto al Lago Titicaca, nadar, caminar, hacer picnic y
+                  tomar fotografias. Lleva protector solar, sombrero y agua.
+                </p>
+                <a class="location-map-button inline-map-button" id="mapsChaniLink" href="#" target="_blank" rel="noreferrer">
+                  <i class="fa-solid fa-map-location-dot" aria-hidden="true"></i>
+                  Ver ubicacion de Playa Blanca
+                </a>
+              </div>
+            </div>
+            <button class="return-menu" type="button" data-scroll-target="mainMenu">
+              <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+              Volver a la botonera
+            </button>
+          </article>
+
+          <article class="info-card" id="laundry">
+            <div class="card-heading">
+              <i class="fa-solid fa-shirt" aria-hidden="true"></i>
+              <div>
+                <p class="section-label">Ayuda</p>
+                <h2>Lavanderia</h2>
+              </div>
+            </div>
+            <p class="card-copy">
+              Servicio de lavado y secado para que puedas continuar tu viaje con ropa
+              limpia y lista. Podemos coordinar la recoleccion y entrega desde recepcion.
+            </p>
+            <div class="service-details">
+              <div class="service-detail">
+                <h3>Precio</h3>
+                <p><strong>15 Bs por kilogramo</strong>, incluye lavado y secado.</p>
+              </div>
+              <div class="service-detail">
+                <h3>Tiempo estimado</h3>
+                <p>Entrega aproximada de <strong>3 a 6 horas</strong>, segun la demanda del dia.</p>
+              </div>
+              <div class="service-detail">
+                <h3>Recomendacion</h3>
+                <p>Para entrega el mismo dia, solicita el servicio durante la manana.</p>
+              </div>
+            </div>
+            <a class="primary-button" id="laundryWhatsapp" href="#">
+              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+              Solicitar lavanderia
+            </a>
+            <button class="return-menu" type="button" data-scroll-target="mainMenu">
+              <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+              Volver a la botonera
+            </button>
+          </article>
+
+          <article class="info-card" id="luggage">
+            <div class="card-heading">
+              <i class="fa-solid fa-suitcase-rolling" aria-hidden="true"></i>
+              <div>
+                <p class="section-label">Ayuda</p>
+                <h2>Guardaequipaje gratuito</h2>
+              </div>
+            </div>
+            <p class="card-copy">
+              Si llegas antes del check-in o quieres seguir disfrutando Copacabana
+              despues del check-out, puedes dejar tu equipaje con nosotros sin costo
+              adicional.
+            </p>
+            <div class="service-details">
+              <div class="service-detail">
+                <h3>Gratis para huespedes</h3>
+                <p>Servicio sin costo adicional para todos nuestros huespedes.</p>
+              </div>
+              <div class="service-detail">
+                <h3>Disponible</h3>
+                <p>Antes del check-in y despues del check-out en cualquiera de nuestros hoteles.</p>
+              </div>
+              <div class="service-detail">
+                <h3>Como solicitarlo</h3>
+                <p>Avísanos en recepcion o contactanos por WhatsApp para coordinarlo.</p>
+              </div>
+            </div>
+            <a class="primary-button" id="luggageWhatsapp" href="https://wa.me/59177526512?text=Hola%2C%20soy%20hu%C3%A9sped%20del%20hotel.%20Quisiera%20solicitar%20el%20servicio%20gratuito%20de%20guardaequipaje.%20%C2%BFPodr%C3%ADan%20ayudarme%20a%20coordinarlo%3F" target="_blank" rel="noreferrer">
+              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+              Solicitar guardaequipaje
+            </a>
+            <button class="return-menu" type="button" data-scroll-target="mainMenu">
+              <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+              Volver a la botonera
+            </button>
+          </article>
+
+          <article class="info-card" id="faq">
+            <div class="card-heading">
+              <i class="fa-regular fa-circle-question" aria-hidden="true"></i>
+              <div>
+                <p class="section-label">Dudas</p>
+                <h2>Preguntas frecuentes</h2>
+              </div>
+            </div>
+            <div class="faq-list">
+              <div class="faq-item">
+                <h3>El agua del grifo es potable?</h3>
+                <p>No. Recomendamos consumir agua embotellada. Puedes solicitarla en recepcion o comprarla en tiendas cercanas.</p>
+              </div>
+              <div class="faq-item">
+                <h3>Hay agua caliente?</h3>
+                <p>Si. Todas las habitaciones cuentan con agua caliente. Si no funciona correctamente, avisanos por WhatsApp o en recepcion.</p>
+              </div>
+              <div class="faq-item">
+                <h3>El WiFi es gratuito?</h3>
+                <p>Si. El acceso es gratuito para todos los huespedes. La contrasena esta en la seccion WiFi.</p>
+              </div>
+              <div class="faq-item">
+                <h3>Cual es el horario de check-in y check-out?</h3>
+                <p>Check-in desde las 12:00 p.m. y check-out hasta las 11:00 a.m. Para ingreso temprano o salida tardia, consulta disponibilidad.</p>
+              </div>
+              <div class="faq-item">
+                <h3>Puedo dejar mi equipaje?</h3>
+                <p>Si. El guardaequipaje es gratuito antes del check-in y despues del check-out.</p>
+              </div>
+              <div class="faq-item">
+                <h3>El desayuno esta incluido?</h3>
+                <p>Depende de tu reserva. Si esta incluido, se sirve de 8:00 a.m. a 10:00 a.m.</p>
+              </div>
+              <div class="faq-item">
+                <h3>Ofrecen lavanderia?</h3>
+                <p>Si. Lavado y secado por 15 Bs/kg, con entrega estimada de 3 a 6 horas segun demanda.</p>
+              </div>
+              <div class="faq-item">
+                <h3>Como puedo pedir un taxi?</h3>
+                <p>Hay taxis en las plazas principales. Tambien podemos ayudarte a solicitar uno desde recepcion.</p>
+              </div>
+              <div class="faq-item">
+                <h3>Donde puedo reservar tours?</h3>
+                <p>Puedes reservar por WhatsApp, en recepcion o comprar directamente en el muelle.</p>
+              </div>
+              <div class="faq-item">
+                <h3>Aceptan pagos con tarjeta?</h3>
+                <p>Si. Aceptamos pagos con tarjeta y tambien en efectivo.</p>
+              </div>
+              <div class="faq-item">
+                <h3>Esta permitido fumar?</h3>
+                <p>No esta permitido fumar dentro de las habitaciones. Usa solamente las areas permitidas.</p>
+              </div>
+              <div class="faq-item">
+                <h3>Hay horario de silencio?</h3>
+                <p>Si. Para el descanso de todos, manten el ruido al minimo entre 10:00 p.m. y 7:00 a.m.</p>
+              </div>
+              <div class="faq-item">
+                <h3>Hay enchufes de 220V?</h3>
+                <p>Si. En Bolivia la corriente es 220V. Si necesitas adaptador, consulta en recepcion.</p>
+              </div>
+              <div class="faq-item">
+                <h3>Se admiten mascotas?</h3>
+                <p>Si. Se admiten mascotas.</p>
+              </div>
+              <div class="faq-item">
+                <h3>Tienen parqueo y cocina compartida?</h3>
+                <p>Si. Tenemos parqueo gratuito y cocina compartida para nuestros huespedes.</p>
+              </div>
+              <div class="faq-item">
+                <h3>Necesitas ayuda?</h3>
+                <p>Escribenos por WhatsApp o acercate a recepcion. Estaremos encantados de ayudarte.</p>
+              </div>
+            </div>
+            <button class="return-menu" type="button" data-scroll-target="mainMenu">
+              <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+              Volver a la botonera
+            </button>
+          </article>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>Nexus Guest Guide - Copacabana, Bolivia</p>
+        <p>Para ayuda personalizada, comunicate con recepcion.</p>
+      </footer>
+    </div>
+
+    <a class="floating-whatsapp" id="floatingWhatsapp" href="#" aria-label="Contactar por WhatsApp">
+      <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+    </a>
+
+    <div class="toast" id="copyToast" role="status" aria-live="polite">
+      Contrasena WiFi copiada
+    </div>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
